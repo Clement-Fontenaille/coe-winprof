@@ -1,4 +1,4 @@
-# pob-bench
+# coe-prof
 
 Profiling harness for Path of Building, extracted from the `test/ailment-*` branches of `Clement-Fontenaille/PathOfBuilding` (commit `84d01ce2d` of `test/ailment-in-turn`). It measures what a change to the calculation costs on real builds, by counting calls to `calcs.perform` rather than timing them, and writes per-build JSON results and consolidated Markdown/HTML reports.
 
